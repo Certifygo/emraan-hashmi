@@ -30,7 +30,7 @@ const sunBackground =
   playlistConfig.backgroundImages[1] ?? playlistConfig.backgroundImage
 
 function PlaylistExperience({ playlist }: { playlist: Playlist }) {
-  const [bgMode, setBgMode] = useState<BgMode>('moon')
+  const [bgMode, setBgMode] = useState<BgMode>('sun')
   const [queueOpen, setQueueOpen] = useState(false)
 
   const {
