@@ -10,7 +10,7 @@ export const playlistConfig: PlaylistConfig = {
   youtubePlaylistUrl:
     'https://music.youtube.com/playlist?list=PLM1--p4myXtE',
 
-  backgroundImage: '/backgrounds/bg-moon.png',
+  backgroundImage: '/backgrounds/bg-sun.png',
 
   /** [0] = moon mode, [1] = sun mode */
   backgroundImages: [
